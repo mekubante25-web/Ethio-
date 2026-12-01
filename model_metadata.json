@@ -1,0 +1,141 @@
+{
+    "project_name": "Agricultural Drought Risk Prediction and Recommendation System in Ethiopia",
+    "best_model_name": "XGBoost",
+    "risk_labels": [
+        "No Drought",
+        "Moderate Drought",
+        "Severe Drought"
+    ],
+    "features": [
+        "Region",
+        "Agro_Ecological_Zone",
+        "Soil_Type",
+        "Previous_Crop",
+        "Rainfall_mm",
+        "Max_Temp_C",
+        "Min_Temp_C",
+        "Humidity_pct",
+        "Evapotranspiration_mm",
+        "Soil_Moisture_pct",
+        "Mean_Temp_C",
+        "Temperature_Range_C"
+    ],
+    "categorical_features": [
+        "Region",
+        "Agro_Ecological_Zone",
+        "Soil_Type",
+        "Previous_Crop"
+    ],
+    "numeric_features": [
+        "Rainfall_mm",
+        "Max_Temp_C",
+        "Min_Temp_C",
+        "Humidity_pct",
+        "Evapotranspiration_mm",
+        "Soil_Moisture_pct",
+        "Mean_Temp_C",
+        "Temperature_Range_C"
+    ],
+    "recommendations": {
+        "No Drought": {
+            "Recommended_Crops": [
+                "Teff",
+                "Maize",
+                "Wheat",
+                "Barley",
+                "Sorghum",
+                "Common bean"
+            ],
+            "Recommended_Actions": [
+                "Use locally recommended planting dates and certified, suitable seed.",
+                "Maintain soil fertility through locally appropriate organic and mineral inputs.",
+                "Use contour farming, residue retention and other soil-conservation practices.",
+                "Monitor rainfall and soil moisture during the growing season.",
+                "Use integrated pest and disease management."
+            ]
+        },
+        "Moderate Drought": {
+            "Recommended_Crops": [
+                "Sorghum",
+                "Pearl millet",
+                "Early-maturing maize varieties",
+                "Cowpea",
+                "Chickpea"
+            ],
+            "Recommended_Actions": [
+                "Prefer locally tested, early-maturing or drought-tolerant varieties.",
+                "Conserve soil moisture using mulch, residue cover and minimum soil disturbance where suitable.",
+                "Harvest and store runoff safely using locally approved water-harvesting methods.",
+                "Adjust planting decisions to verified onset-of-rain information.",
+                "Prioritize limited supplemental irrigation for critical crop growth stages where water is available.",
+                "Monitor crop condition and local drought advisories frequently."
+            ]
+        },
+        "Severe Drought": {
+            "Recommended_Crops": [
+                "Short-duration sorghum",
+                "Pearl millet",
+                "Cowpea"
+            ],
+            "Recommended_Actions": [
+                "Consult local agricultural extension staff before planting; avoid committing scarce seed and inputs without a rainfall outlook.",
+                "Prioritize short-duration, locally proven drought-tolerant crops only where planting conditions remain viable.",
+                "Protect remaining soil moisture with mulch and reduce avoidable soil disturbance.",
+                "Prioritize available water for essential household and livestock needs and use irrigation only under a safe local water plan.",
+                "Consider replanting or alternative livelihood decisions only with local extension guidance.",
+                "Monitor food security, livestock condition and official early-warning information; seek support when needed."
+            ]
+        }
+    },
+    "metrics": [
+        {
+            "Model": "XGBoost",
+            "CV_Macro_F1": 0.9962,
+            "Test_Accuracy": 1.0,
+            "Test_Balanced_Accuracy": 1.0,
+            "Test_Macro_Precision": 1.0,
+            "Test_Macro_Recall": 1.0,
+            "Test_Macro_F1": 1.0,
+            "Training_Time_Seconds": 25.5107
+        },
+        {
+            "Model": "Decision Tree",
+            "CV_Macro_F1": 0.9922,
+            "Test_Accuracy": 1.0,
+            "Test_Balanced_Accuracy": 1.0,
+            "Test_Macro_Precision": 1.0,
+            "Test_Macro_Recall": 1.0,
+            "Test_Macro_F1": 1.0,
+            "Training_Time_Seconds": 60.8937
+        },
+        {
+            "Model": "Random Forest",
+            "CV_Macro_F1": 0.9825,
+            "Test_Accuracy": 0.9966,
+            "Test_Balanced_Accuracy": 0.9855,
+            "Test_Macro_Precision": 0.9987,
+            "Test_Macro_Recall": 0.9855,
+            "Test_Macro_F1": 0.9919,
+            "Training_Time_Seconds": 72.6987
+        }
+    ],
+    "location_holdout_macro_f1": {
+        "Decision Tree": 1.0,
+        "Random Forest": 1.0,
+        "XGBoost": 1.0
+    },
+    "limitations": [
+        "The uploaded workbook contains only Enhanced_Dataset and no crop/action recommendation columns.",
+        "Recommendations are editable provisional rules and require local agronomic validation.",
+        "The target categories are supplied labels; independent drought observations were not provided.",
+        "No observation-date column is available, so future-year temporal validation is not possible.",
+        "No monthly rainfall series is available, so official SPI or SPEI cannot be calculated.",
+        "The model classifies supplied drought categories; it is not yet a validated future forecasting system."
+    ],
+    "software_versions": {
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.6.1",
+        "xgboost": "3.4.1"
+    }
+}
