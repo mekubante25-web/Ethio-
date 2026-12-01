@@ -1,0 +1,177 @@
+{
+  "labels": [
+    "No Drought",
+    "Moderate Drought",
+    "Severe Drought"
+  ],
+  "total_records": 1485,
+  "class_counts": {
+    "No Drought": 1273,
+    "Moderate Drought": 117,
+    "Severe Drought": 95
+  },
+  "class_pct": {
+    "No Drought": 85.72,
+    "Moderate Drought": 7.88,
+    "Severe Drought": 6.4
+  },
+  "weather_means_by_category": {
+    "Rainfall_mm": {
+      "No Drought": 875.3378,
+      "Moderate Drought": 316.1795,
+      "Severe Drought": 190.6
+    },
+    "Max_Temp_C": {
+      "No Drought": 23.5762,
+      "Moderate Drought": 34.3043,
+      "Severe Drought": 37.8611
+    },
+    "Min_Temp_C": {
+      "No Drought": 12.4497,
+      "Moderate Drought": 19.2111,
+      "Severe Drought": 22.7758
+    },
+    "Humidity_pct": {
+      "No Drought": 60.9622,
+      "Moderate Drought": 41.1641,
+      "Severe Drought": 36.9874
+    },
+    "Evapotranspiration_mm": {
+      "No Drought": 6.0248,
+      "Moderate Drought": 7.978,
+      "Severe Drought": 8.6526
+    },
+    "Soil_Moisture_pct": {
+      "No Drought": 38.6819,
+      "Moderate Drought": 17.655,
+      "Severe Drought": 11.5887
+    }
+  },
+  "region_by_category": {
+    "Afar": {
+      "No Drought": 25,
+      "Moderate Drought": 37,
+      "Severe Drought": 70
+    },
+    "Amhara": {
+      "No Drought": 324,
+      "Moderate Drought": 6,
+      "Severe Drought": 0
+    },
+    "Benishangul-Gumuz": {
+      "No Drought": 66,
+      "Moderate Drought": 0,
+      "Severe Drought": 0
+    },
+    "Dire Dawa": {
+      "No Drought": 30,
+      "Moderate Drought": 3,
+      "Severe Drought": 0
+    },
+    "Gambella": {
+      "No Drought": 33,
+      "Moderate Drought": 0,
+      "Severe Drought": 0
+    },
+    "Oromia": {
+      "No Drought": 355,
+      "Moderate Drought": 8,
+      "Severe Drought": 0
+    },
+    "SNNP": {
+      "No Drought": 230,
+      "Moderate Drought": 1,
+      "Severe Drought": 0
+    },
+    "Sidama": {
+      "No Drought": 33,
+      "Moderate Drought": 0,
+      "Severe Drought": 0
+    },
+    "Somali": {
+      "No Drought": 22,
+      "Moderate Drought": 52,
+      "Severe Drought": 25
+    },
+    "Tigray": {
+      "No Drought": 155,
+      "Moderate Drought": 10,
+      "Severe Drought": 0
+    }
+  },
+  "model_metrics": [
+    {
+      "Model": "Decision Tree",
+      "CV_Macro_F1": 0.9922,
+      "Test_Accuracy": 1.0,
+      "Test_Balanced_Accuracy": 1.0,
+      "Test_Macro_F1": 1.0
+    },
+    {
+      "Model": "Random Forest",
+      "CV_Macro_F1": 0.9922,
+      "Test_Accuracy": 1.0,
+      "Test_Balanced_Accuracy": 1.0,
+      "Test_Macro_F1": 1.0
+    },
+    {
+      "Model": "XGBoost",
+      "CV_Macro_F1": 0.9962,
+      "Test_Accuracy": 1.0,
+      "Test_Balanced_Accuracy": 1.0,
+      "Test_Macro_F1": 1.0
+    }
+  ],
+  "best_model": "XGBoost",
+  "feature_importance": [
+    {
+      "Feature": "Rainfall_mm",
+      "Importance_Mean": 0.6745
+    },
+    {
+      "Feature": "Max_Temp_C",
+      "Importance_Mean": 0.0
+    },
+    {
+      "Feature": "Min_Temp_C",
+      "Importance_Mean": 0.0
+    },
+    {
+      "Feature": "Humidity_pct",
+      "Importance_Mean": 0.0
+    },
+    {
+      "Feature": "Evapotranspiration_mm",
+      "Importance_Mean": 0.0
+    },
+    {
+      "Feature": "Soil_Moisture_pct",
+      "Importance_Mean": 0.0
+    },
+    {
+      "Feature": "Mean_Temp_C",
+      "Importance_Mean": 0.0
+    },
+    {
+      "Feature": "Temperature_Range_C",
+      "Importance_Mean": 0.0
+    }
+  ],
+  "confusion_matrix": [
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      23,
+      0
+    ],
+    [
+      0,
+      0,
+      19
+    ]
+  ]
+}
