@@ -2,6 +2,5 @@ streamlit>=1.35
 pandas
 numpy
 joblib
-# Replace the next two lines with the exact versions printed at the end of train_model.py
-scikit-learn
+scikit-learn==1.6.1
 xgboost
