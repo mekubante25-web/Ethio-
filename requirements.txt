@@ -1,0 +1,7 @@
+streamlit>=1.35
+pandas
+numpy
+joblib
+# Replace the next two lines with the exact versions printed at the end of train_model.py
+scikit-learn
+xgboost
