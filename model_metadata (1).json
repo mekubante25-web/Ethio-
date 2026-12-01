@@ -1,0 +1,30 @@
+{
+  "best_model_name": "XGBoost",
+  "risk_labels": [
+    "No Drought",
+    "Moderate Drought",
+    "Severe Drought"
+  ],
+  "features": [
+    "Rainfall_mm",
+    "Max_Temp_C",
+    "Min_Temp_C",
+    "Humidity_pct",
+    "Evapotranspiration_mm",
+    "Soil_Moisture_pct",
+    "Mean_Temp_C",
+    "Temperature_Range_C"
+  ],
+  "base_inputs": [
+    "Rainfall_mm",
+    "Max_Temp_C",
+    "Min_Temp_C",
+    "Humidity_pct",
+    "Evapotranspiration_mm",
+    "Soil_Moisture_pct"
+  ],
+  "software_versions": {
+    "scikit_learn": "1.6.1",
+    "xgboost": "3.4.1"
+  }
+}
